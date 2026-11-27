@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Favorites",
+    "description": "Adds a Favorites section under New session, above the sessions list. Star a chat from its row or right-click menu; add a project from a chat's or project's right-click menu. Favorites are saved in this browser.",
+    "detail": "docs/DETAIL.md"
+  }
+}

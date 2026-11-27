@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Favoris",
+    "description": "Ajoute une section Favoris sous Nouvelle session, au-dessus de la liste des sessions. Marquez une discussion avec l’étoile de sa ligne ou le menu contextuel ; ajoutez un projet depuis le menu contextuel d’une discussion ou d’un projet. Les favoris sont enregistrés dans ce navigateur.",
+    "detail": "docs/DETAIL.md"
+  }
+}

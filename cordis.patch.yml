@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-favorites
+      name: '@local/dsh-favorites'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Favoriten",
+    "description": "Fügt unter Neue Sitzung, über der Sitzungsliste, einen Favoritenbereich hinzu. Markieren Sie einen Chat mit dem Stern in der Zeile oder über das Kontextmenü; Projekte fügen Sie über das Kontextmenü eines Chats oder Projekts hinzu. Favoriten werden in diesem Browser gespeichert.",
+    "detail": "docs/DETAIL.md"
+  }
+}

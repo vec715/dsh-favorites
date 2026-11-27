@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Favoritos",
+    "description": "Adiciona uma seção de favoritos abaixo de Nova sessão, acima da lista de sessões. Marque um chat com a estrela da linha ou pelo menu de contexto; adicione um projeto pelo menu de contexto de um chat ou projeto. Os favoritos ficam salvos neste navegador.",
+    "detail": "docs/DETAIL.md"
+  }
+}
